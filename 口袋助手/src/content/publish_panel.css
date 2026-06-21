@@ -1,0 +1,14 @@
+#pocket-helper-state-root .ph-state-step[data-status="pending"] .ph-step-marker {
+  background: #e2e8f0;
+  color: #64748b;
+}
+
+#pocket-helper-state-root .ph-state-note {
+  max-height: 92px;
+  overflow: auto;
+}
+
+#pocket-helper-state-root .ph-state-actions button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}

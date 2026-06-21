@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>口袋助手 · 搬家配置</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="hero">
+        <div class="hero-logo" aria-hidden="true">助</div>
+        <div>
+          <h1>淘宝默认搬家配置</h1>
+          <p>本页只控制本地行为，不会向任何外部服务发送数据。</p>
+        </div>
+      </header>
+
+      <form id="config-form" class="card" novalidate>
+        <section>
+          <h2>基础</h2>
+          <label class="field">
+            <span class="label">配置名称</span>
+            <input type="text" name="configName" maxlength="20" required />
+          </label>
+          <label class="field">
+            <span class="label">标题最大字符数 (按汉字 2 / ASCII 1 计算)</span>
+            <input type="number" name="titleMaxLength" min="20" max="120" required />
+          </label>
+          <label class="field">
+            <span class="label">默认总库存</span>
+            <input type="number" name="defaultStock" min="0" max="10000" required />
+          </label>
+        </section>
+
+        <section>
+          <h2>多件优惠</h2>
+          <label class="field switch-row">
+            <span class="label">启用多件优惠</span>
+            <input type="checkbox" name="enableMultiDiscount" />
+          </label>
+          <label class="field">
+            <span class="label">满件门槛</span>
+            <input type="number" name="multiDiscountThreshold" min="2" max="20" />
+          </label>
+          <label class="field">
+            <span class="label">折扣 (0.1 - 9.9)</span>
+            <input type="number" name="multiDiscountRate" step="0.1" min="0.1" max="9.9" />
+          </label>
+        </section>
+
+        <section>
+          <h2>物流与图片</h2>
+          <label class="field">
+            <span class="label">默认运费模板 ID</span>
+            <input type="text" name="freightTemplateId" placeholder="未填则需在发布页人工选择" />
+          </label>
+          <label class="field">
+            <span class="label">主图上传策略</span>
+            <select name="mainImageStrategy">
+              <option value="auto">自动 (默认)</option>
+              <option value="manual">仅提示，不自动写入</option>
+            </select>
+          </label>
+          <label class="field">
+            <span class="label">详情图插入策略</span>
+            <select name="detailImageStrategy">
+              <option value="auto">自动尝试插入</option>
+              <option value="manual">不自动插入，等待人工</option>
+            </select>
+          </label>
+          <label class="field">
+            <span class="label">SKU 图绑定策略</span>
+            <select name="skuImageStrategy">
+              <option value="auto">按 SKU 名称匹配 (默认)</option>
+              <option value="off">不绑定 SKU 图</option>
+            </select>
+          </label>
+        </section>
+
+        <section>
+          <h2>调试</h2>
+          <label class="field switch-row">
+            <span class="label">在控制台打印详细日志</span>
+            <input type="checkbox" name="debug" />
+          </label>
+        </section>
+
+        <footer class="actions">
+          <button type="button" class="ghost" id="reset-defaults">恢复默认</button>
+          <button type="submit" class="primary">保存配置</button>
+          <span class="status" id="status" role="status" aria-live="polite"></span>
+        </footer>
+      </form>
+
+      <section class="card hint">
+        <h2>边界提醒</h2>
+        <ul>
+          <li>插件不会自动点击「提交宝贝信息」「付款」「下单」按钮。</li>
+          <li>类目映射保持人工确认，避免错类目造成流量损失。</li>
+          <li>遇到运费模板异常或验证码时，请直接在淘宝原生页面完成。</li>
+        </ul>
+      </section>
+    </main>
+
+    <script src="options.js"></script>
+  </body>
+</html>

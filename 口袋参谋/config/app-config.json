@@ -1,0 +1,8 @@
+{
+  "env": "build",
+  "isDeBug": false,
+  "cdnHost": "https://cdn-v3.koudai89.com/v2_build",
+  "apiHost": "https://p-api.koudai89.com",
+  "toolsPluginToken": "9d7f3e956f5941d59ae7968440c370191943d125525f4cef8269f2d06aad0595",
+  "versions": "5.53"
+}

@@ -1,0 +1,7 @@
+interface:
+  display_name: "插件复现项目经理"
+  short_description: "将口袋参谋功能复现需求拆成开发方案"
+  default_prompt: "Use $plugin-repro-project-manager to turn my plugin reproduction requirement into an implementation plan and task ticket."
+
+policy:
+  allow_implicit_invocation: true

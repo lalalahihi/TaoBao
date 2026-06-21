@@ -1,0 +1,115 @@
+{
+  "manifest_version": 3,
+  "name": "口袋助手",
+  "description": "商品采集、选品库、单品搬家和图片下载辅助工具。",
+  "version": "0.5.0",
+  "permissions": [
+    "storage",
+    "downloads",
+    "activeTab",
+    "scripting",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://item.taobao.com/*",
+    "https://detail.tmall.com/*",
+    "https://*.taobao.com/*",
+    "https://*.tmall.com/*",
+    "https://*.alicdn.com/*",
+    "https://safe.koudai89.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://item.taobao.com/*",
+        "https://detail.tmall.com/*"
+      ],
+      "js": [
+        "src/content/source_category_core.js",
+        "src/content/source_detail_bridge.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "https://item.taobao.com/*",
+        "https://detail.tmall.com/*"
+      ],
+      "js": [
+        "src/content/shared.js",
+        "src/content/source_category_core.js",
+        "src/content/taobao_detail_collector.js",
+        "src/content/image_download_panel.js",
+        "src/content/sidebar.js"
+      ],
+      "css": [
+        "src/content/sidebar.css",
+        "src/content/image_download_panel.css"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://item.upload.taobao.com/sell/ai/category.htm*"
+      ],
+      "js": [
+        "src/content/shared.js",
+        "src/content/category_matching.js",
+        "src/content/category_info_panel.js",
+        "src/content/category_panel.js"
+      ],
+      "css": [
+        "src/content/sidebar.css",
+        "src/content/category_info_panel.css"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://item.upload.taobao.com/*"
+      ],
+      "js": [
+        "src/content/publish_core.js",
+        "src/content/publish_bridge.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "https://item.upload.taobao.com/*"
+      ],
+      "js": [
+        "src/content/publish_core.js",
+        "src/content/publish_bootstrap.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://item.upload.taobao.com/*"
+      ],
+      "js": [
+        "src/content/shared.js",
+        "src/content/publish_core.js",
+        "src/content/publish_panel.js"
+      ],
+      "css": [
+        "src/content/sidebar.css",
+        "src/content/publish_panel.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+    "service_worker": "src/background/service_worker.js"
+  },
+  "options_ui": {
+    "page": "src/options/options.html",
+    "open_in_tab": true
+  },
+  "action": {
+    "default_title": "口袋助手"
+  }
+}

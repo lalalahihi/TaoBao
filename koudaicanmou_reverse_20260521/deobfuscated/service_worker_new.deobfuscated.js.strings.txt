@@ -1,0 +1,90 @@
+)}`;chrome.cookies.get({url:t,name:name},t=>{e({success:!0,data:t})})});break;case
+)}`;chrome.cookies.getAll({url:t},t=>{e({success:!0,data:t})})});break;case
+)}`;chrome.cookies.getAll({url:t},t=>{let r=
+)}return{success:!0,cookies:r,cookiesStr:s}}catch(e){return console.error(
+, \n                        items: items,\n                        messageId: messageId\n                    }, 
+, listener), 5000);\n                },\n                set: function(items, callback) {\n                    const messageId = 
+,...t},s=await fetch(e,r);return await s.json()}catch(e){return null}}static async ajaxData(e){try{const t=await fetch(e.url,{method:e.type||e.method||
+,...t},s=await fetch(e,r);return await s.json()}catch(e){return null}}static async postData(e,t={}){try{const r={method:
+,cookie:c}};let l=null;try{l=await sendProxyRequestWithRetry(i,2)}catch(e){console.error(
+,headers:e.headers,body:e.data?JSON.stringify(e.data):void 0});return
+,secure:s,httpOnly:a}),e.domain&&(t.domain=e.domain),await chrome.cookies.set(t)}return{success:!0,msg:
+:cookieResult=await new Promise(e=>{const t=domain.startsWith(
+:return await IndexedDBManager.getItem(data);case
+:return await IndexedDBManager.removeItem(data);case
+:return await IndexedDBManager.setItem(data);case
+;try{c=(await chrome.cookies.getAll({url:
+===e.dataType?await t.text():await t.json()}catch(e){return null}}}function generateUUID(){return
+[FileUpload] 上传失败:
+[FileUpload] 分片上传失败:
+[FileUpload] 批量上传失败:
+[IframeManager] 发送消息失败:
+[IframeManager] 批量注入失败:
+[IframeManager] 查找失败:
+[IframeManager] 样式注入失败:
+[IframeManager] 注入失败:
+[IframeManager] 获取 iframe 失败:
+[IndexedDB] getItem 异常:
+[IndexedDB] removeItem 异常:
+[IndexedDB] setItem 异常:
+[Service Worker] ❌ 配置或 iframeHandler 预热失败:
+[V3 PDD] ========== ❌ 拦截处理失败 ==========
+[V3 PDD] ========== ❌ 拦截处理失败，不刷新页面 ==========
+[V3 PDD] ❌ details.requestBody 为 undefined
+[V3 PDD] ❌ details.requestBody.raw 为 undefined
+[V3 PDD] ❌ details.requestBody.raw[0] 为 undefined
+[V3 PDD] ❌ 无法获取 tabId
+[V3 PDD] ❌ 更新数据失败:
+[V3 PDD] 错误信息:
+[V3 PDD] 错误堆栈:
+[V3 iframe] ❌ 脚本注入失败:
+[iframe注入] 执行错误:
+[removeCookie] ❌ 删除失败:
+[配置管理器] ❌ 从 CDN 更新 config.json 失败:
+application/json
+cj-plugin-token
+cj-user-token
+config/app-config.json
+config/iframeHandler.js
+cookie
+cookie_change
+fileUpload
+fxg.jinritemai.com/ffa/g/create
+getCookies
+get_cookies_str
+get_current_cookies
+goodsDetail
+https://mms.pinduoduo.com/glide/mms/goodsCommit/action/edit*
+https://safe.koudai89.com/plugin/api/move/proxyRequest
+iframe
+iframeHandler
+image
+item.upload.taobao.com/sell
+items 必须是数组
+kdds_iframe_handler_meta_v1
+kdds_iframe_handler_source_v1
+market.m.taobao.com
+mobile\\.yangkeduo\\.com/goods.*\\.html
+pdd_clear_hijack_flag
+pdd_save_to_indexeddb
+pdd_set_hijack_flag
+pdd_transform_request_body
+pdd_update_goods_detail
+pic
+proxy_api_request
+qn.taobao.com
+removeCookie
+script/interceptor/config.json
+sell.publish.tmall.com/tmall/publish.htm
+setCookies
+source/iframeHandler.js
+taobao.com
+tmall.com
+uploadLarge
+uploadMultiple
+uploadSingle
+wangpu.taobao.com
+wares-jdm.jd.com/newPublish
+wares-jdm.jd.com/popPublish
+❌ [V3 PDD] 更新 localStorage 失败:
+未知的 Cookie 操作

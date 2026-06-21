@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>口袋助手侧边栏预览</title>
+    <link rel="stylesheet" href="./src/content/sidebar.css">
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background: #eef3f8;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+      }
+
+      .mock-page {
+        width: min(980px, calc(100vw - 64px));
+        margin: 32px auto;
+        padding: 24px;
+        border-radius: 12px;
+        background: #ffffff;
+        box-shadow: 0 12px 34px rgba(15, 23, 42, 0.08);
+      }
+
+      .mock-hero {
+        display: grid;
+        grid-template-columns: 320px 1fr;
+        gap: 24px;
+      }
+
+      .mock-image,
+      .mock-line,
+      .mock-block {
+        border-radius: 8px;
+        background: #e7edf5;
+      }
+
+      .mock-image {
+        height: 320px;
+      }
+
+      .mock-line {
+        height: 18px;
+        margin-bottom: 14px;
+      }
+
+      .mock-line.short {
+        width: 52%;
+      }
+
+      .mock-line.price {
+        width: 34%;
+        height: 28px;
+        background: #fee2e2;
+      }
+
+      .mock-block {
+        height: 220px;
+        margin-top: 24px;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="mock-page">
+      <section class="mock-hero">
+        <div class="mock-image"></div>
+        <div>
+          <div class="mock-line"></div>
+          <div class="mock-line short"></div>
+          <div class="mock-line price"></div>
+          <div class="mock-line"></div>
+          <div class="mock-line short"></div>
+        </div>
+      </section>
+      <div class="mock-block"></div>
+    </main>
+    <script src="./src/content/shared.js"></script>
+    <script src="./src/content/taobao_detail_collector.js"></script>
+    <script src="./src/content/sidebar.js"></script>
+  </body>
+</html>

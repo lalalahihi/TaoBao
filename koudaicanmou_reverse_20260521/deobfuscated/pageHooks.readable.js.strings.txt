@@ -1,0 +1,20 @@
+.tmall_sku_template_hook
+Json
+Json2
+custom_img
+custom_value
+custom_value_list
+fxg.jinritemai.com/ffa/g/create?
+importSkuTemplate
+item.upload.taobao.com/sell
+jsonBody
+mobile.yangkeduo.com/proxy/api/api/oak/integration/render?pdduid
+sell.publish.tmall.com
+sell.publish.tmall.com/excel/sku/exportSkuTemplate
+sell.publish.tmall.com/tmall/publish.htm
+tmall_sku_template_hook
+upload
+wares-jdm.jd.com/newPublish
+wares-jdm.jd.com/popPublish
+修改 importSkuTemplate 请求失败:
+解析天猫SKU模板响应失败:

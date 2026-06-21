@@ -1,0 +1,472 @@
+[
+  {
+    "p": "components/app_detail.js",
+    "ok": true,
+    "status": 200,
+    "size": 12197
+  },
+  {
+    "p": "components/app_sycm.js",
+    "ok": false,
+    "status": 403
+  },
+  {
+    "p": "components/index_v3.js",
+    "ok": false,
+    "status": 403
+  },
+  {
+    "p": "components/anti_content_sendCode.js",
+    "ok": true,
+    "status": 200,
+    "size": 120970
+  },
+  {
+    "p": "components/app_ztc_login.js",
+    "ok": true,
+    "status": 200,
+    "size": 23589
+  },
+  {
+    "p": "components/chrome_send/request.js",
+    "ok": true,
+    "status": 200,
+    "size": 43785
+  },
+  {
+    "p": "components/style/css_kdcm.css",
+    "ok": true,
+    "status": 200,
+    "size": 21564
+  },
+  {
+    "p": "components/style/detail.css",
+    "ok": true,
+    "status": 200,
+    "size": 6295
+  },
+  {
+    "p": "components/style/detail-css.css",
+    "ok": true,
+    "status": 200,
+    "size": 13407
+  },
+  {
+    "p": "components/style/gg-all.css",
+    "ok": true,
+    "status": 200,
+    "size": 3430
+  },
+  {
+    "p": "components/tbH5Api.js",
+    "ok": true,
+    "status": 200,
+    "size": 6487
+  },
+  {
+    "p": "components/app_pdd_detail.js",
+    "ok": true,
+    "status": 200,
+    "size": 11786
+  },
+  {
+    "p": "components/page.js",
+    "ok": true,
+    "status": 200,
+    "size": 74012
+  },
+  {
+    "p": "components/Element/index.css",
+    "ok": true,
+    "status": 200,
+    "size": 232508
+  },
+  {
+    "p": "components/app_v3.js",
+    "ok": false,
+    "status": 403
+  },
+  {
+    "p": "components/style/login.css",
+    "ok": true,
+    "status": 200,
+    "size": 3590
+  },
+  {
+    "p": "components/web_send/index.js",
+    "ok": true,
+    "status": 200,
+    "size": 27696
+  },
+  {
+    "p": "components/chrome_send/index.js",
+    "ok": true,
+    "status": 200,
+    "size": 32010
+  },
+  {
+    "p": "components/tb_trade_bridge.js",
+    "ok": true,
+    "status": 200,
+    "size": 1785
+  },
+  {
+    "p": "components/utils_v3.js",
+    "ok": true,
+    "status": 200,
+    "size": 109476
+  },
+  {
+    "p": "dist/tb_sycm_dpfx/css.css",
+    "ok": true,
+    "status": 200,
+    "size": 12652
+  },
+  {
+    "p": "dist/tb_sycm_dpfx/myEcharts.js",
+    "ok": true,
+    "status": 200,
+    "size": 22480
+  },
+  {
+    "p": "dist/tb_sycm_hskfq/css.css",
+    "ok": true,
+    "status": 200,
+    "size": 5752
+  },
+  {
+    "p": "dist/tb_sycm_dpfx/page.js",
+    "ok": true,
+    "status": 200,
+    "size": 53347
+  },
+  {
+    "p": "dist/tb_subway/index.css",
+    "ok": true,
+    "status": 200,
+    "size": 147547
+  },
+  {
+    "p": "dist/tb_sycm_hskfq/myEcharts.js",
+    "ok": true,
+    "status": 200,
+    "size": 49375
+  },
+  {
+    "p": "dist/tb_sycm/index.css",
+    "ok": true,
+    "status": 200,
+    "size": 232611
+  },
+  {
+    "p": "dist/pdd_sycm/index.css",
+    "ok": true,
+    "status": 200,
+    "size": 232611
+  },
+  {
+    "p": "dist/tb_sycm_dpfx/index.js",
+    "ok": true,
+    "status": 200,
+    "size": 266505
+  },
+  {
+    "p": "dist/tb_trade/new/app.js",
+    "ok": true,
+    "status": 200,
+    "size": 11961
+  },
+  {
+    "p": "dist/tb_sycm_hskfq/page.js",
+    "ok": true,
+    "status": 200,
+    "size": 189673
+  },
+  {
+    "p": "dist/tb_trade/css.css",
+    "ok": true,
+    "status": 200,
+    "size": 439076
+  },
+  {
+    "p": "dist2/1688_detail/css/index.css",
+    "ok": true,
+    "status": 200,
+    "size": 141289
+  },
+  {
+    "p": "dist2/goods_manager/css/index.css",
+    "ok": true,
+    "status": 200,
+    "size": 187003
+  },
+  {
+    "p": "dist2/jd_detail/css/index.css",
+    "ok": true,
+    "status": 200,
+    "size": 150452
+  },
+  {
+    "p": "dist2/check_panel/js/index.js",
+    "ok": true,
+    "status": 200,
+    "size": 484240
+  },
+  {
+    "p": "dist/tb_sycm_hskfq/index.js",
+    "ok": true,
+    "status": 200,
+    "size": 366696
+  },
+  {
+    "p": "dist2/open_sdk/js/index.js",
+    "ok": true,
+    "status": 200,
+    "size": 84410
+  },
+  {
+    "p": "dist2/plugin_test/css/index.css",
+    "ok": true,
+    "status": 200,
+    "size": 9432
+  },
+  {
+    "p": "dist2/plugin_test/js/index.js",
+    "ok": true,
+    "status": 200,
+    "size": 212240
+  },
+  {
+    "p": "dist2/jd_detail/js/index.js",
+    "ok": true,
+    "status": 200,
+    "size": 628059
+  },
+  {
+    "p": "dist2/tb_detail_new/css/index.css",
+    "ok": true,
+    "status": 200,
+    "size": 140643
+  },
+  {
+    "p": "dist2/open_utils/js/index.js",
+    "ok": true,
+    "status": 200,
+    "size": 158076
+  },
+  {
+    "p": "dist2/tb_list_new/css/index.css",
+    "ok": true,
+    "status": 200,
+    "size": 54965
+  },
+  {
+    "p": "dist2/tb_myseller/css/index.css",
+    "ok": true,
+    "status": 200,
+    "size": 33838
+  },
+  {
+    "p": "dist2/tb_detail_new/js/index.js",
+    "ok": true,
+    "status": 200,
+    "size": 637490
+  },
+  {
+    "p": "dist2/tb_shop_new/css/index.css",
+    "ok": true,
+    "status": 200,
+    "size": 68440
+  },
+  {
+    "p": "dist/tb_subway/subway2_decode.js",
+    "ok": true,
+    "status": 200,
+    "size": 4054764
+  },
+  {
+    "p": "dist2/tb_myseller/js/index.js",
+    "ok": true,
+    "status": 200,
+    "size": 131693
+  },
+  {
+    "p": "modules/sycm/tb_sycm.js",
+    "ok": true,
+    "status": 200,
+    "size": 8362
+  },
+  {
+    "p": "modules/tb_alimama/tb_alimama.js",
+    "ok": true,
+    "status": 200,
+    "size": 35661
+  },
+  {
+    "p": "source/Element/index.css",
+    "ok": false,
+    "status": 403
+  },
+  {
+    "p": "source/Element/index.js",
+    "ok": false,
+    "status": 403
+  },
+  {
+    "p": "dist2/tb_shop_new/js/index.js",
+    "ok": true,
+    "status": 200,
+    "size": 269836
+  },
+  {
+    "p": "source/Layui/css/layer.css",
+    "ok": false,
+    "status": 403
+  },
+  {
+    "p": "source/Layui/layui.all.js",
+    "ok": false,
+    "status": 403
+  },
+  {
+    "p": "source/FileSaver.js",
+    "ok": false,
+    "status": 403
+  },
+  {
+    "p": "source/Moment/index.js",
+    "ok": false,
+    "status": 403
+  },
+  {
+    "p": "source/address-parse.js",
+    "ok": false,
+    "status": 403
+  },
+  {
+    "p": "source/china.js",
+    "ok": false,
+    "status": 403
+  },
+  {
+    "p": "source/clipboard.js",
+    "ok": false,
+    "status": 403
+  },
+  {
+    "p": "source/echarts.common.js",
+    "ok": false,
+    "status": 403
+  },
+  {
+    "p": "source/crypto-js.js",
+    "ok": false,
+    "status": 403
+  },
+  {
+    "p": "source/echarts.min.js",
+    "ok": false,
+    "status": 403
+  },
+  {
+    "p": "source/iconfont/iconfont.css",
+    "ok": false,
+    "status": 403
+  },
+  {
+    "p": "source/ext/sentry.js",
+    "ok": false,
+    "status": 403
+  },
+  {
+    "p": "source/jsencrypt.js",
+    "ok": false,
+    "status": 403
+  },
+  {
+    "p": "source/jquery.js",
+    "ok": false,
+    "status": 403
+  },
+  {
+    "p": "source/json2csv.js",
+    "ok": false,
+    "status": 403
+  },
+  {
+    "p": "source/jszip.js",
+    "ok": false,
+    "status": 403
+  },
+  {
+    "p": "source/md5.js",
+    "ok": false,
+    "status": 403
+  },
+  {
+    "p": "source/pako-min.js",
+    "ok": false,
+    "status": 403
+  },
+  {
+    "p": "source/safe/AesApp.js",
+    "ok": false,
+    "status": 403
+  },
+  {
+    "p": "source/num.js",
+    "ok": false,
+    "status": 403
+  },
+  {
+    "p": "source/safe/AesApp_2.js",
+    "ok": false,
+    "status": 403
+  },
+  {
+    "p": "dist2/tb_list_new/js/index.js",
+    "ok": true,
+    "status": 200,
+    "size": 218943
+  },
+  {
+    "p": "source/sycm/index.js",
+    "ok": false,
+    "status": 403
+  },
+  {
+    "p": "source/vue.js",
+    "ok": false,
+    "status": 403
+  },
+  {
+    "p": "dist2/1688_detail/js/index.js",
+    "ok": true,
+    "status": 200,
+    "size": 476147
+  },
+  {
+    "p": "dist/pdd_sycm/index.js",
+    "ok": true,
+    "status": 200,
+    "size": 3357331
+  },
+  {
+    "p": "dist/tb_trade/new/index.js",
+    "ok": true,
+    "status": 200,
+    "size": 2966739
+  },
+  {
+    "p": "modules/rubik/rubik.js",
+    "ok": true,
+    "status": 200,
+    "size": 4624339
+  },
+  {
+    "p": "dist2/goods_manager/js/index.js",
+    "ok": true,
+    "status": 200,
+    "size": 3497389
+  }
+]

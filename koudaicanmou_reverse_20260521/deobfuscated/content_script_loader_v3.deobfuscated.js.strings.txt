@@ -1,0 +1,6 @@
+,messageId:e,requestBody:s.requestBody,goodsDetail:s.goodsDetail,source:
+,messageId:r.messageId,apiConfig:r.apiConfig},e=>{chrome.runtime.lastError?window.postMessage({type:
+,storageType:s,messageId:r.messageId,items:e,source:
+===s?chrome.storage.sync:chrome.storage.local).set(r.items,()=>{chrome.runtime.lastError?window.postMessage({type:
+pdd_transform_
+pdd_transform_request_body

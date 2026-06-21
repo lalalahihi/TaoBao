@@ -1,0 +1,570 @@
+{
+  "version": "1.0.9",
+  "coreLibraries": [
+    "source/jquery.js",
+    "source/vue.js",
+    "source/Element/index.js",
+    "source/md5.js",
+    "source/Layui/layui.all.js",
+    "source/Moment/index.js",
+    "source/jsencrypt.js",
+    "source/crypto-js.js",
+    "source/json2csv.js",
+    "source/clipboard.js",
+    "source/echarts.min.js",
+    "source/FileSaver.js",
+    "source/jszip.js",
+    "source/ext/sentry.js"
+  ],
+  "coreRemoteLibraries": [
+  ],
+  "coreStyles": [
+    "source/Element/index.css",
+    "source/Layui/css/layer.css",
+    "source/iconfont/iconfont.css"
+  ],
+  "modules": [
+    {
+      "name": "webtools",
+      "patterns": ["operatingTools/nonTraceSingle","chajian/superSearch1688","chajian/exportShopGoods","chajian/superSearchPdd","chajian/carFigureDownload","chajian/searchPic","chajian/changweici"],
+      "versionKey": "open_sdk",
+      "localScripts": [],
+      "localModules": [],
+      "localStyles": [
+      ],
+      "remoteScripts": [
+        "dist2/open_sdk/js/index.js@open_sdk"
+      ],
+      "remoteStyles": [],
+      "enabled": true
+    }, {
+      "name": "plugin_test",
+      "patterns": ["127.0.0.1:807/testApi.html","127.0.0.2:807/testApi.html"],
+      "versionKey": "tb_detail_new",
+      "localScripts": [
+        "source/echarts.min.js",
+        "source/china.js",
+        "source/sycm/index.js",
+        "source/safe/AesApp.js",
+        "source/safe/AesApp_2.js",
+         "dist2/plugin_test/js/index.js"
+      ],
+      "localModules": [],
+      "localStyles": [
+      ],
+      "remoteScripts": [
+        "dist2/plugin_test/js/index.js",
+        "dist2/open_utils/js/index.js@open_utils"
+      ],
+      "remoteStyles": [
+        "dist2/plugin_test/css/index.css"
+      ],
+      "enabled": true
+    },
+    {
+      "name": "tb_detail",
+      "patterns": [
+        "detail.tmall.com",
+        "chaoshi.detail.tmall.com",
+        "item.taobao.com",
+        "detail.tmall.hk",
+        "detail.liangxinyao.com",
+        "detail.yao.95095.com"
+      ],
+      "versionKey": "tb_detail_new",
+      "localScripts": [
+        "source/echarts.min.js",
+        "source/china.js"
+      ],
+      "localStyles": [],
+      "remoteScripts": [
+        "dist2/tb_detail_new/js/index.js",
+        "dist2/goods_manager/js/index.js@goods_m"
+      ],
+      "remoteStyles": [
+        "dist2/tb_detail_new/css/index.css",
+        "dist2/goods_manager/css/index.css@goods_m"
+      ],
+      "enabled": true,
+      "permissions": []
+    },
+    {
+      "name": "msycm",
+      "patterns": [
+        "sycm.taobao.com/portal",
+        "sycm.taobao.com/mc",
+        "sycm.taobao.com/cc",
+        "sycm.taobao.com/flow",
+        "sycm.taobao.com/ipoll",
+        "sycm.taobao.com/xsite",
+        "sycm.taobao.com/adm",
+        "sycm.taobao.com/bda",
+        "sycm.taobao.com/fa",
+        "sycm.taobao.com/datawar",
+        "sycm.taobao.com/qos",
+        "sycm.taobao.com/csp",
+        "sycm.taobao.com/cds",
+        "sycm.taobao.com/s_live"
+      ],
+      "versionKey": "tb_sycm",
+      "localScripts": [
+        "source/num.js",
+        "source/sycm/index.js"
+      ],
+      "localStyles": [],
+      "remoteScripts": [
+        "components/utils_v3.js@default",
+        "components/app_v3.js@default",
+        "components/page.js@default" ,
+        "components/index_v3.js@default",
+        "dist2/open_utils/js/index.js@open_utils",
+        "components/app_sycm.js",
+
+        "components/anti_content_sendCode.js@default",
+        "components/chrome_send/index.js@default",
+        "components/chrome_send/request.js@default",
+        "components/web_send/index.js@default",
+        "components/tbH5Api.js@default",
+
+        "dist/tb_sycm_dpfx/page.js",
+        "dist/tb_sycm_dpfx/myEcharts.js",
+        "dist/tb_sycm_dpfx/index.js",
+        "dist/tb_sycm_hskfq/page.js",
+        "dist/tb_sycm_hskfq/myEcharts.js",
+        "dist/tb_sycm_hskfq/index.js",
+        "modules/sycm/tb_sycm.js"
+      ],
+      "remoteStyles": [
+        "components/style/gg-all.css",
+        "components/style/css_kdcm.css",
+        "components/style/login.css",
+        
+        "components/Element/index.css",
+        "dist/tb_sycm/index.css",
+        "dist/tb_sycm_dpfx/css.css",
+        "dist/tb_sycm_hskfq/css.css"
+      ],
+      "enabled": true
+    },
+    {
+      "name": "subway",
+      "patterns": [
+        "subway.simba.taobao.com",
+        "subway.simba.tmall.hk",
+        "newamp.taobao.com/list.html",
+        "zuanshi.taobao.com",
+        "ad.alimama.com"
+      ],
+      "versionKey": "tb_ztc",
+      "localScripts": [],
+      "localStyles": [],
+      "remoteScripts": [
+        "components/app_ztc_login.js",
+        "dist/tb_subway/subway2_decode.js"
+      ],
+      "remoteStyles": [
+        "dist/tb_subway/index.css"
+      ],
+      "enabled": true
+    },
+    {
+      "name": "tb_trade",
+      "patterns": [
+        "trade.taobao.com/trade/itemlist",
+        "myseller.taobao.com",
+        "qn.taobao.com"
+      ],
+      "versionKey": "tb_maijia",
+      "localScripts": [
+        "source/address-parse.js"
+      ],
+      "localStyles": [],
+      "remoteScripts": [
+        "dist2/goods_manager/js/index.js@goods_m",
+        "components/app_v3.js@default",
+        "dist2/open_utils/js/index.js@open_utils",
+        "components/utils_v3.js@default",
+        "components/anti_content_sendCode.js@default",
+        "components/tbH5Api.js@default",
+        "dist2/check_panel/js/index.js",
+        "dist2/tb_myseller/js/index.js",
+        "dist/tb_trade/new/index.js",
+        "components/tb_trade_bridge.js",
+        "dist/tb_trade/new/app.js"
+      ],
+      "remoteStyles": [
+        "dist2/goods_manager/css/index.css@goods_m",
+        "components/style/gg-all.css@default",
+        "components/style/css_kdcm.css@default",
+        "components/style/login.css@default",
+        "dist/tb_trade/css.css@default",
+        "dist2/tb_myseller/css/index.css@default"
+        
+      ],
+      "enabled": true
+    },
+    {
+      "name": "tb_list",
+      "patterns": [
+        "s.taobao.com/search",
+        "new-s.taobao.com"
+      ],
+      "versionKey": "tb_search",
+      "localScripts": [
+        "source/china.js"
+      ],
+      "localStyles": [],
+      "remoteScripts": [
+        "dist2/tb_list_new/js/index.js"
+      ],
+      "remoteStyles": [
+        "dist2/tb_list_new/css/index.css"
+      ],
+      "enabled": true
+    },
+    {
+      "name": "tb_shop",
+      "patterns": [
+        "tmall.com/search.htm",
+        "taobao.com/search.htm",
+        "tmall.com/category.htm",
+        "taobao.com/category.htm",
+        "tmall.com/category-",
+        "taobao.com/category-"
+      ],
+      "versionKey": "goods_m",
+      "localScripts": [
+        "source/echarts.common.js"
+      ],
+      "localStyles": [],
+      "remoteScripts": [
+        "dist2/tb_shop_new/js/index.js"
+      ],
+      "remoteStyles": [
+        "dist2/tb_shop_new/css/index.css"
+      ],
+      "enabled": true
+    },
+    {
+      "name": "1688_detail",
+      "patterns": [
+        "detail.1688.com/offer/",
+        "/page/offerlist.htm",
+        "1688.com/offer/"
+      ],
+      "versionKey": "1688_detail_new",
+      "localScripts": [
+ 
+      ],
+      "localStyles": [],
+      "remoteScripts": [
+        "dist2/1688_detail/js/index.js",
+        "dist2/goods_manager/js/index.js@goods_m"
+      ],
+      "remoteStyles": [
+        "dist2/1688_detail/css/index.css",
+        "dist2/goods_manager/css/index.css@goods_m"
+      ],
+      "enabled": true
+    },
+    {
+      "name": "pdd_sycm",
+      "patterns": [
+        "mms.pinduoduo.com",
+        "live.pinduoduo.com"
+      ],
+      "versionKey": "pdd_sycm",
+      "localScripts": [
+        "source/echarts.common.js"
+      ],
+      "localStyles": [],
+      "remoteScripts": [
+        "components/app_pdd_detail.js",
+        "dist/pdd_sycm/index.js",
+        "dist2/goods_manager/js/index.js@goods_m"
+      ],
+      "remoteStyles": [
+        "components/style/login.css",
+        "dist/pdd_sycm/index.css",
+        "dist2/goods_manager/css/index.css@goods_m"
+      ],
+      "enabled": true
+    },
+    {
+      "name": "pdd_ykd",
+      "patterns": [
+        "yangkeduo.com/",
+        "mobile.pinduoduo.com/"
+      ],
+      "versionKey": "pdd_ykd",
+      "localScripts": [
+        "source/echarts.common.js",
+        "source/safe/AesApp.js",
+        "source/safe/AesApp_2.js",
+        "source/pako-min.js"
+      ],
+      "localStyles": [],
+      "remoteScripts": [
+          "dist2/goods_manager/js/index.js@goods_m"
+      ],
+      "remoteStyles": [
+           "dist2/goods_manager/css/index.css@goods_m"
+      ],
+      "enabled": true
+    },
+    {
+      "name": "jd_consum",
+      "patterns": [
+        "item.jd.com/",
+        "item.jd.hk/",
+        "i-item.jd.com/",
+        "search.jd.com/",
+        "npcitem.jd.hk/"
+      ],
+      "versionKey": "jd_consum",
+      "localScripts": [],
+      "localStyles": [],
+      "remoteScripts": [
+        "dist2/jd_detail/js/index.js",
+        "dist2/goods_manager/js/index.js@goods_m"
+      ],
+      "remoteStyles": [
+        "dist2/jd_detail/css/index.css",
+        "dist2/goods_manager/css/index.css@goods_m"
+      ],
+      "enabled": true
+    },
+    {
+      "name": "dy_detail",
+      "patterns": [
+        "buyin.jinritemai.com/ecommerce/trade/detail"
+      ],
+      "versionKey": "dy_detail",
+      "localScripts": [],
+      "localStyles": [],
+      "remoteScripts": [
+        "dist2/goods_manager/js/index.js@goods_m"
+      ],
+      "remoteStyles": [
+        "components/style/login.css",
+        "dist2/goods_manager/css/index.css@goods_m"
+      ],
+      "enabled": true
+    },
+    {
+      "name": "douyin_detail",
+      "patterns": [
+        "haohuo.jinritemai.com/ecommerce/trade/detail",
+        "c.guantou.com/ecommerce/trade/detail"
+      ],
+      "versionKey": "douyin_detail",
+      "localScripts": [],
+      "localStyles": [],
+      "remoteScripts": [
+        "dist2/goods_manager/js/index.js@goods_m"
+      ],
+      "remoteStyles": [
+        "components/style/login.css",
+        "dist2/goods_manager/css/index.css@goods_m"
+      ],
+      "enabled": true
+    },
+    {
+      "name": "xhs_detail",
+      "patterns": [
+        "xiaohongshu.com/goods-detail"
+      ],
+      "versionKey": "xhs_detail",
+      "localScripts": [],
+      "localStyles": [],
+      "remoteScripts": [
+        "dist2/goods_manager/js/index.js@goods_m"
+      ],
+      "remoteStyles": [
+        "components/style/login.css",
+        "dist2/goods_manager/css/index.css@goods_m"
+      ],
+      "enabled": true
+    },
+    {
+      "name": "xiaohongshu_publisher",
+      "patterns": [
+        "ark.xiaohongshu.com"
+      ],
+      "versionKey": "goods_m",
+      "localScripts": [
+        "source/echarts.common.js"
+      ],
+      "localStyles": [],
+      "remoteScripts": [
+        "dist2/goods_manager/js/index.js@goods_m"
+      ],
+      "remoteStyles": [
+        "components/style/login.css",
+        "dist2/goods_manager/css/index.css@goods_m"
+      ],
+      "enabled": true,
+      "permissions": []
+    },
+    {
+      "name": "tb_alimama",
+      "patterns": [
+        "one.alimama.com"
+      ],
+      "versionKey": "tb_alimama",
+      "localScripts": [],
+      "localStyles": [],
+      "remoteScripts": [
+        "components/app_ztc_login.js",
+        "modules/tb_alimama/tb_alimama.js"
+      ],
+      "remoteStyles": [],
+      "enabled": true
+    },
+    {
+      "name": "goods_manager",
+      "patterns": [
+        "item.upload.taobao.com",
+        "sucai.wangpu.taobao.com",
+        "sell.publish.tmall.com"
+      ],
+      "versionKey": "goods_m",
+      "localScripts": [],
+      "localStyles": [],
+      "remoteScripts": [
+        "dist2/goods_manager/js/index.js@goods_m"
+      ],
+      "remoteStyles": [
+        "components/style/login.css",
+        "dist2/goods_manager/css/index.css@goods_m"
+      ],
+      "enabled": true,
+      "permissions": []
+    },
+    {
+      "name": "kuai_shou_publisher",
+      "patterns": [
+        "s.kwaixiaodian.com",
+        "app.kwaixiaodian.com"
+      ],
+      "versionKey": "goods_m",
+      "localScripts": [],
+      "localStyles": [],
+      "remoteScripts": [
+        "dist2/goods_manager/js/index.js@goods_m"
+      ],
+      "remoteStyles": [
+        "dist2/goods_manager/css/index.css@goods_m"
+      ],
+      "enabled": true,
+      "permissions": []
+    },
+    {
+      "name": "douyin_publisher",
+      "patterns": [
+        "fxg.jinritemai.com",
+        "haohuo.jinritemai.com",
+        "douyin.com"
+      ],
+      "versionKey": "goods_m",
+      "localScripts": [],
+      "localStyles": [],
+      "remoteScripts": [
+        "dist2/goods_manager/js/index.js@goods_m"
+      ],
+      "remoteStyles": [
+        "dist2/goods_manager/css/index.css@goods_m"
+      ],
+      "enabled": true,
+      "permissions": []
+    },
+    {
+      "name": "weidian_publisher",
+      "patterns": [
+        "store.weixin.qq.com",
+        "weidian.com"
+      ],
+      "versionKey": "goods_m",
+      "localScripts": [],
+      "localStyles": [],
+      "remoteScripts": [
+        "dist2/goods_manager/js/index.js@goods_m"
+      ],
+      "remoteStyles": [
+        "dist2/goods_manager/css/index.css@goods_m"
+      ],
+      "enabled": true,
+      "permissions": []
+    },
+    {
+      "name": "jd_publisher",
+      "patterns": [
+        "wares-jdm.jd.com"
+      ],
+      "versionKey": "goods_m",
+      "localScripts": [],
+      "localStyles": [],
+      "remoteScripts": [
+        "dist2/goods_manager/js/index.js@goods_m"
+      ],
+      "remoteStyles": [
+        "dist2/goods_manager/css/index.css@goods_m"
+      ],
+      "enabled": true,
+      "permissions": []
+    },{
+      "name": "xianyu_publisher",
+      "patterns": [
+        "goofish.com"
+      ],
+      "versionKey": "goods_m",
+      "localScripts": [],
+      "localStyles": [],
+      "remoteScripts": [
+        "dist2/goods_manager/js/index.js@goods_m"
+      ],
+      "remoteStyles": [
+        "dist2/goods_manager/css/index.css@goods_m"
+      ],
+      "enabled": true,
+      "permissions": []
+    },{
+      "name": "1688_publisher",
+      "patterns": [
+        "offer-new.1688.com"
+      ],
+      "versionKey": "goods_m",
+      "localScripts": [],
+      "localStyles": [],
+      "remoteScripts": [
+        "dist2/goods_manager/js/index.js@goods_m"
+      ],
+      "remoteStyles": [
+        "dist2/goods_manager/css/index.css@goods_m"
+      ],
+      "enabled": true,
+      "permissions": []
+    },
+    {
+      "name": "rubik",
+      "patterns": [
+        "tuijian.taobao.com/indexbp-display.html",
+        "tuijian.taobao.com"
+      ],
+      "versionKey": "rubik",
+      "localScripts": [
+        "source/echarts.common.js"
+      ],
+      "localStyles": [],
+      "remoteScripts": [
+        "components/app_detail.js",
+        "modules/rubik/rubik.js"
+      ],
+      "remoteStyles": [
+        "components/style/detail-css.css",
+        "components/style/detail.css"
+      ],
+      "enabled": true
+    }
+  ]
+}

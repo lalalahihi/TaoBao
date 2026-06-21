@@ -1,0 +1,7 @@
+interface:
+  display_name: "插件复现代码专家"
+  short_description: "用浏览器观察 + 自研代码复现口袋参谋功能并跨类目验证"
+  default_prompt: "Use $plugin-repro-code-expert to implement and verify the assigned Kou Dai Can Mou reproduction task, then write back to the task ticket and 开发日志."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,8 @@
+var i = require("./4901.js");
+module.exports = function (t) {
+  if (typeof t == "object") {
+    return t !== null;
+  } else {
+    return i(t);
+  }
+};

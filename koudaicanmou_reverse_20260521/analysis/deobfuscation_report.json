@@ -1,0 +1,32 @@
+[
+  {
+    "file": "source/iframeHandler.js",
+    "output": "iframeHandler.deobfuscated.js",
+    "originalBytes": 123244,
+    "strings": 82
+  },
+  {
+    "file": "script/service_worker_new.js",
+    "output": "service_worker_new.deobfuscated.js",
+    "originalBytes": 99322,
+    "strings": 90
+  },
+  {
+    "file": "script/content_script_loader_v3.js",
+    "output": "content_script_loader_v3.deobfuscated.js",
+    "originalBytes": 7306,
+    "strings": 6
+  },
+  {
+    "file": "script/interceptor/injected.js",
+    "output": "interceptor_injected.deobfuscated.js",
+    "originalBytes": 8096,
+    "strings": 8
+  },
+  {
+    "file": "source/pageHooks.js",
+    "output": "pageHooks.readable.js",
+    "originalBytes": 15491,
+    "strings": 20
+  }
+]

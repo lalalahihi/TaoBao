@@ -1,0 +1,82 @@
+));var _0xc8g7ba;const isSelected=picItem&&picItem['classList']['toString']()['includes'](
+);_0x99416c=7+7;for(let i=623432^623432;i<imageCount;i++){let _0x53491e;if(_0x40_0xce4===
+);if(_0xeab7d){_0xeab7d['click']();await _0xg3adcc500;}if(imageCount>15){const _0xccca4b=document['getElementById'](
+);if(item)_0x2675dc['add'](item);};_0xgg_0xc7g=2+4;document['querySelectorAll'](`img[title=
+);var _0x5dg7ab;const _0x372c5f=new DataTransfer();_0x5dg7ab=501926^501920;_0x372c5f['items']['add'](new File([_0xed61df],_0x12_0x089,{'type':
+);window['__KDDS_IFRAME_UPLOADING__']=false;return;}if(document['body']['innerHTML']['includes'](
+.UploadPanel_baseConfigItem__h2XCu
+.upload-video-bottom .next-btn-primary
+.upload-video-dialog
+:"sku"});}}await _0xb81f();let _0x643c=385552^385559,_0xc3166b=false;for(let i=849926^849926;i<_0x40bfe[
+:"upload video completed"},"https://sell.publish.tmall.com");}};_0x14829d=950567^950565;window[
+:"upload video error",
+:error},"https://sell.publish.tmall.com");}event[
+;}else if(choseImg['match'](new RegExp('^(.+?)_sku_search_img_(.+)$',
+CJ_IFRAME_READY
+CJ_REQUEST_IFRAME_READY
+CJ_SELECT_IMAGES
+CJ_UPLOAD
+PLUG_UPLOAD_IMAGE
+PicList_title_wrap
+[KDDS iframe] SKU批量选图未找到素材(已重试):
+[KDDS iframe] 检测到验证码 UI 但未取到 iframe URL，跳过父页验证握手
+]!=="https://sell.publish.tmall.com"){return;}if(event[
+](",")){_0xf46cdc=!![];_0x5g8bd="sku_img";_0xf775b=_0x20_0x573[159241^159243][
+](",")){_0xf46cdc=!![];_0x5g8bd="sku_search_img";_0xf775b=_0x45b[354787^354785][
+]("[class^=VideoList--imageWrapper] img"),777218^777238);var _0x14829d=5+8;const _0xff5f4c=async event=>{if(event[
+]());_0xea324e=`${_0x20_0x573[936341^936340]}_sku_img_`;}else{if(choseImg[
+]());_0xea324e=`${_0x45b[331685^331684]}_sku_search_img_`;}else{var _0xd63d=0+1;const _0x20_0x573=choseImg[
+]();}else if(!_0x5cd7f){const _0xfb858f=item[
+](`${expectedName}.`)||name===expectedName);if(isUploaded){continue;}let _0x73369b=_0x02d[i];var _0x22bc;let url="https://"+_0x2439g[
+](fullImageName)!==-1){try{el[
+](new RegExp("^(.+?)_sku_img_(.+)$",""))){_0x5g8bd="sku_img";}}}var _0x93caeb;const _0xf4a=document[
+](new RegExp("^(.+?)_sku_search_img_(.+)$",""))){_0x5g8bd="sku_search_img";}else if(choseImg[
+]({"url":url,"name":`${_0x259cfc}_sku_${i}.jpg`,
+]);resolve(blob);};});}function _0x4c1f6b(blob){return new Promise(resolve=>{const _0xcgfe=new Image();_0xcgfe[
+]);resolve(false);};});}function _0x54648e(blob){return new Promise(resolve=>{const _0x459e=new Image();_0x459e[
+])return false;var _0x1e12c;const item=_0xfga[625003^625003];_0x1e12c=0+6;const _0x5cd7f=item[
+];i++){var _0x43799e;const expectedName=`${_0x259cfc}_sku_${i}`;_0x43799e=205354^205354;const isUploaded=_0x6bf1bf[
+]==="start upload video"){clearInterval(_0x4652a);window[
+__KDDS_IFRAME_CLICKING__
+__KDDS_IFRAME_SELECTING__
+__KDDS_IFRAME_UPLOADING__
+__V3_IFRAME_HANDLER_LOADED__
+await_upload_img_list
+div.baxia-dialog iframe[src]
+div[class^='PicList_pic_item']
+div[class^='PicList_title_wrap']
+div[class^='UploadPanel_baseConfigItem']
+drawImage
+glpddh
+goodsDetail
+goodsId
+https://sell.publish.tmall.com
+iframe loaded
+iframeHandler-等待元素被移除超时
+iframeType
+image
+image/jpeg
+imageCount
+items
+li.next-menu-item
+market.m.taobao.com/app/crs-qn/sucai-selector-ng
+pic
+pic_id
+pic_list
+qn.taobao.com/qn/image-bank.htm
+qn.taobao.com/qn/video-bank.htm
+skuBatchExpectedCount
+skuBatchSelectedCount
+skuBatchSelectedHashes
+sku_img
+sku_search_img
+sucai.wangpu.taobao.com
+taobao
+taobao.com
+tmall
+tmall.com
+upload progress
+wangpu.taobao.com/user/item/img_upload.htm
+wangpu.taobao.com/user/item/video_upload.htm
+}=options;return new Promise(resolve=>{var _0x5548c=7+3;const _0x16dac=new Image();_0x5548c=336196^336193;_0x16dac[
+找不到'上传图片'按钮，可能iframe未完全加载

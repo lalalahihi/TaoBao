@@ -1,0 +1,296 @@
+.user-center-top{
+	margin-top: 0px!important;
+}
+
+
+/* JD */
+
+
+.nav-box[data-v-70685e7a] {
+	border-radius: 12px;
+	margin: 0px auto;
+	border: 1px solid #DDE3EB;
+	box-sizing: border-box;
+}
+#Detail .dts-offical-icon{
+	position: relative;display: flex;justify-content: center;width: 63px;
+	align-items: center;	
+	background-image: url('https://file.dianshangjiaofu.com/temporary/avatar/16571618927755808');
+	background-size: 100% 100% ;
+	border-radius:6px 0 0 6px!important;
+}
+#Detail .dts-offical-icon img{
+	border-radius: 50%;
+	width: 50px!important;
+	height: 50px!important;
+}
+#Detail .tool_content .btn-label {
+	background-image: url('https://file.dianshangjiaofu.com/temporary/avatar/16571634132434195') !important;
+	background-size: 100% 100%;
+	transform: skewX(0deg)!important;
+}
+#Detail .tool_content .btn-label-bg1 {
+	background-image: url('https://file.dianshangjiaofu.com/temporary/avatar/16571645386414851')!important;
+}
+#Detail .tool_content .marketAnalysis{
+	background: #EFF5FE!important;
+}
+#Detail .tool_content .container{
+	background: #EFF5FE!important;
+}
+#Detail .tool_content .content{
+	background: #EFF5FE!important;
+}
+
+#Detail .tool_content .analysisGroup{
+	background: #EFF5FE!important;
+	margin-top: 0px!important;
+}
+#Detail .tool_content div.btn-label{
+	margin-left: 0px!important;
+}
+
+#Detail .tool_content .cj-top-btn {
+	height: 26px;
+	color: #1a2133;
+	font: 12px/1 PingFangSC-Regular, PingFang SC !important;
+	border: 0px;
+	display: flex;
+	align-items: center;
+	padding: 0 21px;
+	cursor: pointer;
+}
+
+
+#Search .cj-top-btn{
+	margin-left: 5px;
+	line-height: 28px;
+	height: 28px;
+	cursor: pointer;
+	padding: 0 20px;
+	background: #409eff!important;
+	color: #ffffff;
+	border-radius: 3px;
+}
+/* #Search .jd-toggle-btn{
+	display: none;
+} */
+#Search .el-icon-caret-bottom{
+	display: none;
+}
+
+
+#Detail .tool_content .cj-top-btn:hover {
+	color: #409eff !important;
+}
+#Detail .skuTitle[data-v-222a2d49]{
+	color: #ffffff!important;
+}
+
+#Detail .container[data-v-35432024] .relationSkuTitle{
+	color: #ffffff!important;
+}
+[data-v-84b721ee] .similar_title{
+	color: #ffffff!important;
+}
+
+#Detail  .tool_content {
+	margin-left: 10px!important;
+}
+#Detail .cj-web-title{
+	width: 1200px;
+	height: 32px;
+	background: #EFF5FE;
+	border-radius: 16px 16px 16px 16px;
+	opacity: 1;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin: 10px auto 0 auto;
+	position: relative;
+	margin-bottom: 12px;
+}
+
+
+#Detail .cj-web-kf{
+	font-family: Microsoft YaHei-Regular, Microsoft YaHei;
+	font-weight: 400;
+	color: #0F77FF;
+	cursor: pointer;
+	font-size: 14px;
+}
+
+#Detail .cj-web-text{
+	font-family: Microsoft YaHei-Regular, Microsoft YaHei;
+	font-weight: 400;
+	color: #8D8D8D;
+	font-size: 14px;
+}
+#Detail .el-icon-close:before{
+	color: #fff;
+}
+
+
+
+/* 1688 */
+.el-row-bg {
+	background: #EFF5FE!important;
+}
+#Offer .nav-box{
+	padding: 0!important;
+	background: #ffffff!important;
+	border: 1px solid #DDE3EB;
+}
+
+#Offer .nav-box .official-icon{
+	
+}
+#Offer .nav-box .official-icon{
+	position: relative;display: flex;justify-content: center;width: 63px;
+	align-items: center;	
+	background-image: url('https://file.dianshangjiaofu.com/temporary/avatar/16571618927755808');
+	background-size: 100% 100% ;
+	height: 142px!important;
+	border-radius:6px 0 0 6px!important;
+}
+#Offer .nav-box .official-icon img{
+	border-radius: 50%!important;
+	width: 50px!important;
+	height: 50px!important;
+}
+#Offer .nav-box .btn-label{
+	background-image: url('https://file.dianshangjiaofu.com/temporary/avatar/16571634132434195') ;
+	background-size: 100% 100%;
+	transform: skewX(0deg)!important;
+}
+#Offer .nav-box .btn-label-bg1 {
+	background-image: url('https://file.dianshangjiaofu.com/temporary/avatar/16571645386414851')!important;
+}
+#Offer .nav-box .tools_column{
+	margin-top:8px;
+	margin-bottom: 8px;
+	margin-left:5px;
+}
+#Offer .nav-box .second{
+	background: #EFF5FE!important;
+	border-radius: 2px!important;
+	margin-right: 10px;
+}
+#Offer .nav-box .third{
+	background: #EFF5FE!important;
+	border-radius: 2px!important;
+	margin-right: 10px;
+}
+#Offer .nav-box .finally{
+	background: #EFF5FE!important;
+	border-radius: 2px!important;
+	margin-right: 10px;
+}
+
+#Offer .nav-box .el-button--gg{
+	background: #EFF5FE!important;
+}
+
+#Offer .nav-box .category{
+	background: #EFF5FE!important;
+}
+#Offer .nav-box .other{
+	background: #EFF5FE!important;
+}
+#Offer .nav-box .distributorCustomer{
+	background: #EFF5FE!important;
+}
+#Offer .nav-box .distributorCustomer .wrapper{
+	background: #EFF5FE!important;
+}
+#Offer .nav-box .userWrapper{
+	font-size: 12px!important;
+}
+
+#Offer .nav-box .cj-top-btn {
+	height: 26px;
+	color: #1a2133;
+	font: 12px/1 PingFangSC-Regular, PingFang SC !important;
+	border: 0px;
+	display: flex;
+	align-items: center;
+	padding: 0 18px;
+	cursor: pointer;
+}
+#Offer .nav-box .cj-top-btn:hover {
+	color: #409eff !important;
+}
+
+
+
+
+#Offer .cj-web-title{
+	width: 1200px;
+	height: 32px;
+	background: #EFF5FE;
+	border-radius: 16px 16px 16px 16px;
+	opacity: 1;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin: 10px auto 0 auto;
+	position: relative;
+	margin-bottom: 12px;
+}
+
+#Offer .cj-web-kf{
+	font-family: Microsoft YaHei-Regular, Microsoft YaHei;
+	font-weight: 400;
+	color: #0F77FF;
+	cursor: pointer;
+	font-size: 14px;
+}
+
+#Offer .cj-web-text{
+	font-family: Microsoft YaHei-Regular, Microsoft YaHei;
+	font-weight: 400;
+	color: #8D8D8D;
+	font-size: 14px;
+}
+/* .el-dialog__header span{
+	color: #ffffff!important;
+} */
+[data-v-4230b579].comparePrice .el-dialog .title{
+	padding: 15px 10px!important;
+}
+[data-v-f06a470c] .el-dialog__header{
+	min-height: 20px;
+}
+[data-v-2e13756a].ShopAnalysisSearchModal .el-dialog .el-dialog__header span{
+	color: #ffffff!important;
+}
+
+#Offer .el-icon-close:before{
+	color: #fff;
+}
+
+.GoodsItem .infoItem .title[data-v-86bc99ea] {
+	flex: 1;
+	text-align-last: auto !important;
+}
+
+/* #SellOfferToolBtn  .userWrapper{
+	display: none!important;
+} */
+#SellOfferToolBtn  .cj-top-btn{
+	margin-left: 5px;
+	line-height: 28px;
+	height: 28px;
+	cursor: pointer;
+	padding: 0 20px;
+	font-size: 12px!important;
+	background: #409eff!important;
+	color: #ffffff!important;
+	border-radius: 3px;
+}
+[data-v-3a8d3b0c].mainPic .el-dialog .title .el-icon-close {
+	color: #fff!important;
+}
+[data-v-f06a470c].transactionDataAnalysis .el-dialog .el-icon-close:before{
+	color: #fff!important;
+}

@@ -1,0 +1,8 @@
++Date.now();const s={ruleKey:o.ruleKey,ruleName:o.name,itemId:c,pageUrl:n,platform:e.platformId,url:n,requestMethod:
+JSONP
+[KDCM拦截器-Injected] JSONP发送失败:
+data-item-id
+h5api.m.taobao.com
+h5api.m.tmall.com
+mtopjsonp
+script[src*="mtopjsonp"]

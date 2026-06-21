@@ -1,0 +1,90 @@
+{
+  "name": "口袋参谋",
+  "version": "5.53",
+  "manifest_version": 3,
+  "key":"MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAnolia8M3+FWNDK4gpubtYxSp0YolAeAsY/z2TA9Ew4jXNit8aCDR1VqxPTWL/N4ivfJUzt8zdF+f0wCbCPVb7svIcseq8djEN/w08XbYwn9InD8beGaGbnqCjwkW8xrnsKJJLqpx6HUnGIjvIbWIFpIAGcshfEWWENvPppi+RUgkES6GDdWa3HBxPB25G1IuPGAL1tm5eCo9eIrquMk+XlH1m8v0qudL0sAauF4StO2hh9vxyyMupyNmiQpT9q0Kg6cHQbpr+G61UyTtY5T9DfHVgdIFyNX4bKyHaATR/EiE5PM2ONk98nTwk5h4swXhyOxK6aNpbJOIKjzFJwlTnQIDAQAB",
+  "description": "专业的淘宝天猫、拼多多、京东、抖音等平台的卖家运营工具，包括生意参谋、直通车和搜索详情等功能的指数转换、数据分析导出等…",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "19": "icons/icon-19.png",
+    "38": "icons/icon-38.png",
+    "64": "icons/icon-64.png",
+    "128": "icons/icon-128.png"
+  },
+  "short_name": "口袋参谋",
+  "homepage_url": "http://www.koudai89.com",
+  "background": {
+    "service_worker": "script/service_worker_new.js",
+    "type": "module"
+  },
+  "permissions": [
+    "activeTab",
+    "alarms",
+    "background",
+    "cookies",
+    "declarativeContent",
+    "declarativeNetRequest",
+    "declarativeNetRequestFeedback",
+    "declarativeNetRequestWithHostAccess",
+    "downloads",
+    "notifications",
+    "offscreen",
+    "scripting",
+    "sessions",
+    "storage",
+    "tabs",
+    "userScripts",
+    "unlimitedStorage",
+    "webNavigation",
+    "webRequest"
+  ],
+  "host_permissions": [
+      "<all_urls>"
+  ],
+  "externally_connectable": {
+    "ids": [ "*" ],
+    "matches": [ "*://*/*" ],
+    "accepts_tls_channel_id": false
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
+  },
+  "content_scripts": [
+    {
+      "matches": [ "<all_urls>" ],
+      "js": [ "script/interceptor/content_interceptor.js" ],
+      "run_at": "document_start",
+      "all_frames": true,
+      "type": "module",
+      "match_about_blank": true
+    },
+    {
+      "matches": [ "<all_urls>" ],
+      "js": [
+        "script/content_script_loader_v3.js"
+      ],
+      "css": [],
+      "run_at": "document_end",
+      "all_frames": true,
+      "type": "module",
+      "match_about_blank": true
+    }
+  ],
+  "action": {
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "19": "icons/icon-19.png",
+      "38": "icons/icon-38.png",
+      "64": "icons/icon-64.png",
+      "128": "icons/icon-128.png"
+    },
+    "default_title": "口袋参谋(极速版)",
+    "default_popup": "popup.html"
+  },
+  "web_accessible_resources": [
+    {
+      "matches": [ "<all_urls>" ],
+      "resources": [ "source/*", "script/*", "script/work/*", "script/interceptor/*", "config/*"]
+    }
+  ]
+}
